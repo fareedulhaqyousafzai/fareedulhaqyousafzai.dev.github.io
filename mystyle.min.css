@@ -1,5 +1,5 @@
 /* =========================================================
-   1. THEME COLORS & SHADOWS (DARK MODE DEFAULT)
+1. THEME COLORS & SHADOWS (DARK MODE DEFAULT)
 ========================================================= */
 :root {
   /* Brand Colors */
@@ -78,7 +78,7 @@
 }
 
 /* =========================================================
-   2. LIGHT MODE OVERRIDES
+2. LIGHT MODE OVERRIDES
 ========================================================= */
 body.light-mode {
   --text-primary: #1c354f;
@@ -125,12 +125,7 @@ body.light-mode {
   --brand-shadow-hover: 0 14px 34px rgba(16, 149, 213, 0.22), inset 0 1px 0 rgba(255, 255, 255, 1);
   --brand-shadow-sm: 0 6px 18px rgba(16, 149, 213, 0.13);
 
-  --color-javascript: #d97706;
-  --color-jquery: #0769ad;
-  --color-csharp: #9b4993;
-  --color-dotnet: #512bd4;
-  --color-sql: #0078d4;
-  --color-bootstrap: #7952b3;
+  /* Only GitHub changes in Light Mode */
   --color-github: #181717;
   --color-github-glow: #475569;
   --color-github-hover-fg: #ffffff;
