@@ -63,8 +63,8 @@
   --brand-shadow-hover: 0 14px 36px rgba(16, 149, 213, 0.28), 0 0 24px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22);
   --brand-shadow-sm: 0 6px 20px rgba(16, 149, 213, 0.16);
 
-  /* Technology & Brand Accents */
---color-javascript: #f7df1e;
+  /* Technology & Brand Accents (Official Brand Colors) */
+  --color-javascript: #f7df1e;
   --color-jquery: #0769ad;
   --color-csharp: #9b4993;
   --color-dotnet: #512bd4;
@@ -75,7 +75,8 @@
   --color-github-hover-fg: #0f172a;
   --color-github-hover-bg: #ffffff;
   --color-online: #22c55e;
-  
+}
+
 /* =========================================================
 2. LIGHT MODE OVERRIDES
 ========================================================= */
@@ -132,7 +133,7 @@ body.light-mode {
 }
 
 /* =========================================================
-   3. BASE & RESETS
+3. BASE & RESETS
 ========================================================= */
 * {
   margin: 0;
@@ -206,7 +207,7 @@ body:has(.preloader:not(.hide)) {
 }
 
 /* =========================================================
-   4. CUSTOM OVERLAY SCROLLBAR (DESKTOP)
+4. CUSTOM OVERLAY SCROLLBAR (DESKTOP)
 ========================================================= */
 .custom-scrollbar {
   position: fixed;
@@ -294,7 +295,7 @@ body.light-mode .custom-scrollbar-arrow:hover {
 }
 
 /* =========================================================
-   5. TYPOGRAPHY & SHARED SECTION HEADINGS
+5. TYPOGRAPHY & SHARED SECTION HEADINGS
 ========================================================= */
 p,
 li,
@@ -353,7 +354,7 @@ a {
 }
 
 /* =========================================================
-   6. PRELOADER
+6. PRELOADER
 ========================================================= */
 .preloader {
   position: fixed;
@@ -537,7 +538,7 @@ body.light-mode .preloader-progress-bar {
 }
 
 /* =========================================================
-   7. NAVIGATION BAR
+7. NAVIGATION BAR
 ========================================================= */
 .navbar {
   width: 96%;
@@ -745,7 +746,7 @@ body.light-mode .theme-toggle-track {
 }
 
 /* =========================================================
-   8. HERO SECTION
+8. HERO SECTION
 ========================================================= */
 .hero-section {
   position: relative;
@@ -1038,7 +1039,7 @@ body.light-mode .portrait-backdrop {
 }
 
 /* =========================================================
-   9. ABOUT SECTION
+9. ABOUT SECTION
 ========================================================= */
 .about-section {
   position: relative;
@@ -1314,7 +1315,7 @@ body.light-mode .about-description span:hover {
 }
 
 /* =========================================================
-   10. EDUCATION SECTION
+10. EDUCATION SECTION
 ========================================================= */
 .education-section {
   width: 100%;
@@ -1504,7 +1505,7 @@ body.light-mode .about-description span:hover {
 }
 
 /* =========================================================
-   11. SKILLS SECTION (10 FULL-STACK SKILLS — 5x2 DESKTOP GRID)
+11. SKILLS SECTION (10 FULL-STACK SKILLS — 5x2 DESKTOP GRID)
 ========================================================= */
 .skills-section {
   position: relative;
@@ -1572,7 +1573,7 @@ body.light-mode .about-description span:hover {
 }
 
 .skill-glow-html { background-color: #e34f26; }
-.skill-glow-css { background-color: #33a9dc; }
+.skill-glow-css { background-color: #1572b6; }
 .skill-glow-javascript { background-color: var(--color-javascript); }
 .skill-glow-jquery { background-color: var(--color-jquery); }
 .skill-glow-csharp { background-color: var(--color-csharp); }
@@ -1690,6 +1691,7 @@ body.light-mode .skill-card:hover .skill-circle p {
   align-items: center;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
 }
+
 img.skill-icon {
   width: 1em;
   height: 1em;
@@ -1710,19 +1712,23 @@ img.skill-icon {
 .skill-icon-github { font-size: 4.8rem; }
 
 .skill-icon-html { color: #e34f26; }
-.skill-icon-css { color: #33a9dc; }
+.skill-icon-css { color: #1572b6; }
 .skill-icon-javascript { color: var(--color-javascript); }
 .skill-icon-jquery { color: var(--color-jquery); }
 .skill-icon-csharp { color: var(--color-csharp); }
 .skill-icon-dotnet { color: var(--color-dotnet); }
 .skill-icon-sql { color: var(--color-sql); }
 .skill-icon-bootstrap { color: var(--color-bootstrap); }
-.skill-icon-git { color: #f16529; }
+.skill-icon-git { color: #f05032; }
 .skill-icon-github { color: var(--color-github); }
 
 .skill-card:hover .skill-icon {
   transform: scale(1.14);
   filter: drop-shadow(0 0 12px currentColor);
+}
+
+.skill-card:hover img.skill-icon-sql {
+  filter: drop-shadow(0 0 12px var(--color-sql));
 }
 
 body.light-mode .skill-card:hover .skill-icon {
@@ -1733,7 +1739,7 @@ body.light-mode .skill-card:hover .skill-icon {
 .skill-card:hover .skill-circle-html::after { border-color: #e34f26; }
 
 .skill-card:hover .skill-circle-css,
-.skill-card:hover .skill-circle-css::after { border-color: #33a9dc; }
+.skill-card:hover .skill-circle-css::after { border-color: #1572b6; }
 
 .skill-card:hover .skill-circle-javascript,
 .skill-card:hover .skill-circle-javascript::after { border-color: var(--color-javascript); }
@@ -1760,7 +1766,7 @@ body.light-mode .skill-card:hover .skill-icon {
 .skill-card:hover .skill-circle-github::after { border-color: var(--color-github); }
 
 /* =========================================================
-   12. PROJECTS SECTION (DESKTOP 3-COLUMN GRID)
+12. PROJECTS SECTION (DESKTOP 3-COLUMN GRID)
 ========================================================= */
 .projects-section {
   position: relative;
@@ -1770,7 +1776,6 @@ body.light-mode .skill-card:hover .skill-icon {
   background: transparent;
   color: var(--text-primary);
   z-index: 1;
-  padding-top: 10rem;
 }
 
 .projects-section .section-title {
@@ -1801,6 +1806,8 @@ body.light-mode .skill-card:hover .skill-icon {
   right: 4%;
 }
 
+body.light-mode .ambient-glow-left { background: rgba(16, 149, 213, 0.1); }
+body.light-mode .ambient-glow-right { background: rgba(28, 53, 79, 0.06); }
 
 .projects-container {
   position: relative;
@@ -1833,12 +1840,12 @@ body.light-mode .skill-card:hover .skill-icon {
   box-shadow: var(--brand-shadow);
   overflow: hidden;
   cursor: default;
+  margin-top: 4rem;
   transition:
     transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
     border-color 0.35s ease,
     box-shadow 0.35s ease,
     background 0.35s ease;
-    margin-top: 4rem;
 }
 
 .project-card:nth-child(3n + 1) { background: var(--glass-bg-left); }
@@ -2199,9 +2206,9 @@ body.light-mode .project-tab-button.active {
 
 .technology-icon { font-size: 1.18rem; }
 .technology-icon-html { color: #e34c26; }
-.technology-icon-css { color: #264de4; }
+.technology-icon-css { color: #1572b6; }
 .technology-icon-javascript { color: var(--color-javascript); }
-.technology-icon-bootstrap { color: #7952b3; }
+.technology-icon-bootstrap { color: var(--color-bootstrap); }
 
 .technology-tag:hover {
   transform: translateY(-2px);
@@ -2293,7 +2300,7 @@ body.light-mode .project-button-code:hover i {
 }
 
 /* =========================================================
-   13. CONTACT SECTION
+13. CONTACT SECTION
 ========================================================= */
 .contact-section {
   position: relative;
@@ -2503,7 +2510,7 @@ body.light-mode .contact-card-github:hover {
 }
 
 /* =========================================================
-   14. FOOTER
+14. FOOTER
 ========================================================= */
 .footer {
   position: relative;
@@ -2670,7 +2677,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   15. DESKTOP-ONLY HOVER EXPANSION
+15. DESKTOP-ONLY HOVER EXPANSION
 ========================================================= */
 @media (hover: hover) {
   .hero-card:hover::before {
@@ -2692,7 +2699,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   16. LAPTOP & TABLET LANDSCAPE (1024px - 1279px)
+16. LAPTOP & TABLET LANDSCAPE (1024px - 1279px)
 ========================================================= */
 @media (max-width: 1279px) {
   /* Navbar */
@@ -2829,7 +2836,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   17. TABLET PORTRAIT (768px - 1023px)
+17. TABLET PORTRAIT (768px - 1023px)
 ========================================================= */
 @media (max-width: 1023px) {
   /* Navbar & Glass Dropdown Menu */
@@ -3139,6 +3146,7 @@ body.light-mode .footer-brand .brand-dot {
     max-width: 100%;
     scroll-snap-align: center;
     border-radius: 22px;
+    margin-top: 0;
   }
 
   .project-card:last-child:nth-child(odd) {
@@ -3389,7 +3397,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   18. MOBILE PORTRAIT (max-width: 768px)
+18. MOBILE PORTRAIT (max-width: 768px)
 ========================================================= */
 @media (max-width: 768px) {
   /* Hide Custom Overlay Scrollbar */
@@ -3869,6 +3877,7 @@ body.light-mode .footer-brand .brand-dot {
     scroll-snap-align: center;
     border-radius: 16px;
     box-shadow: var(--brand-shadow-sm);
+    margin-top: 0;
   }
 
   .project-card:last-child:nth-child(odd) {
@@ -4164,7 +4173,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   19. MOBILE & COMPACT TABLET LANDSCAPE OPTIMIZATION
+19. MOBILE & COMPACT TABLET LANDSCAPE OPTIMIZATION
        (Pixel 7 / Samsung S24 Ultra / Compact Landscape)
 ========================================================= */
 @media (max-width: 1000px) and (max-height: 600px) and (orientation: landscape) {
@@ -4615,6 +4624,7 @@ body.light-mode .footer-brand .brand-dot {
       "preview body";
     border-radius: 14px;
     overflow: hidden;
+    margin-top: 0;
   }
 
   .project-card:last-child:nth-child(odd) {
@@ -4923,7 +4933,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   20. SMALL MOBILE OPTIMIZATION (max-width: 479px)
+20. SMALL MOBILE OPTIMIZATION (max-width: 479px)
 ========================================================= */
 @media (max-width: 479px) {
   /* Section Headings */
@@ -5216,7 +5226,7 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-   21. HD LAPTOP COMPACT HEIGHT FIT (1360x768 / 1366x768)
+21. HD LAPTOP COMPACT HEIGHT FIT (1360x768 / 1366x768)
 ========================================================= */
 @media (min-width: 1024px) and (max-height: 820px) {
   .projects-section {
