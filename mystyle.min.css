@@ -810,7 +810,7 @@ body .hero-section .hero-card[data-aos],
 
 body .hero-section .hero-card[data-aos].aos-animate:hover,
 .hero-card:hover {
-  transform: translateY(-6px);
+ transform: translateY(-6px) !important;
   background: var(--glass-hover-left);
   border-color: var(--glass-border-hover);
   box-shadow: var(--brand-shadow-hover);
