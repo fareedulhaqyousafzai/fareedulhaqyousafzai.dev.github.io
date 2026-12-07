@@ -1800,14 +1800,7 @@ body.light-mode .skill-card:hover .skill-icon {
   bottom: 20px;
   right: 4%;
 }
-.skill-glow-css { background-color: #1572b6; }
-.skill-icon-css { color: #1572b6; }
-.skill-icon-git { color: #f05032; }
 
-.skill-card:hover .skill-circle-css,
-.skill-card:hover .skill-circle-css::after { border-color: #1572b6; }
-body.light-mode .ambient-glow-left { background: rgba(16, 149, 213, 0.1); }
-body.light-mode .ambient-glow-right { background: rgba(28, 53, 79, 0.06); }
 
 .projects-container {
   position: relative;
