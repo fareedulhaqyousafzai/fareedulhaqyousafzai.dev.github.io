@@ -1691,6 +1691,11 @@ body.light-mode .skill-card:hover .skill-circle p {
   align-items: center;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
 }
+img.skill-icon {
+  width: 1em;
+  height: 1em;
+  object-fit: contain;
+}
 
 .skill-icon-html,
 .skill-icon-css,
