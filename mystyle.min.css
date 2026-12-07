@@ -811,6 +811,8 @@ body .hero-section .hero-card[data-aos],
 body .hero-section .hero-card[data-aos].aos-animate:hover,
 .hero-card:hover {
  transform: translateY(-6px) !important;
+  transition-duration: 0.25s !important;
+  transition-delay: 0s !important;
   background: var(--glass-hover-left);
   border-color: var(--glass-border-hover);
   box-shadow: var(--brand-shadow-hover);
