@@ -64,19 +64,18 @@
   --brand-shadow-sm: 0 6px 20px rgba(16, 149, 213, 0.16);
 
   /* Technology & Brand Accents */
-  --color-javascript: #f7df1e;
-  --color-jquery: #7acef4;
-  --color-csharp: #b95bb0;
-  --color-dotnet: #9b82c4;
-  --color-sql: #38bdf8;
-  --color-bootstrap: #a07ce6;
+--color-javascript: #f7df1e;
+  --color-jquery: #0769ad;
+  --color-csharp: #9b4993;
+  --color-dotnet: #512bd4;
+  --color-sql: #0078d4;
+  --color-bootstrap: #7952b3;
   --color-github: #ffffff;
   --color-github-glow: #94a3b8;
   --color-github-hover-fg: #0f172a;
   --color-github-hover-bg: #ffffff;
   --color-online: #22c55e;
-}
-
+  
 /* =========================================================
 2. LIGHT MODE OVERRIDES
 ========================================================= */
@@ -1801,7 +1800,12 @@ body.light-mode .skill-card:hover .skill-icon {
   bottom: 20px;
   right: 4%;
 }
+.skill-glow-css { background-color: #1572b6; }
+.skill-icon-css { color: #1572b6; }
+.skill-icon-git { color: #f05032; }
 
+.skill-card:hover .skill-circle-css,
+.skill-card:hover .skill-circle-css::after { border-color: #1572b6; }
 body.light-mode .ambient-glow-left { background: rgba(16, 149, 213, 0.1); }
 body.light-mode .ambient-glow-right { background: rgba(28, 53, 79, 0.06); }
 
