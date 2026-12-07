@@ -63,13 +63,14 @@
   --brand-shadow-hover: 0 14px 36px rgba(16, 149, 213, 0.28), 0 0 24px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22);
   --brand-shadow-sm: 0 6px 20px rgba(16, 149, 213, 0.16);
 
-  /* Technology & Brand Accents (Official Brand Colors) */
+  /* Technology & Brand Accents (Dark Mode — Luminous for Dark Navy Circles) */
+  --color-css: #33a9dc;
   --color-javascript: #f7df1e;
-  --color-jquery: #0769ad;
-  --color-csharp: #9b4993;
-  --color-dotnet: #512bd4;
-  --color-sql: #0078d4;
-  --color-bootstrap: #7952b3;
+  --color-jquery: #7acef4;
+  --color-csharp: #b95bb0;
+  --color-dotnet: #9b82c4;
+  --color-sql: #38bdf8;
+  --color-bootstrap: #a07ce6;
   --color-github: #ffffff;
   --color-github-glow: #94a3b8;
   --color-github-hover-fg: #0f172a;
@@ -125,7 +126,14 @@ body.light-mode {
   --brand-shadow-hover: 0 14px 34px rgba(16, 149, 213, 0.22), inset 0 1px 0 rgba(255, 255, 255, 1);
   --brand-shadow-sm: 0 6px 18px rgba(16, 149, 213, 0.13);
 
-  /* Only GitHub changes in Light Mode */
+  /* Technology & Brand Accents (Light Mode — Rich Contrast on White Circles) */
+  --color-css: #1572b6;
+  --color-javascript: #f7df1e;
+  --color-jquery: #0769ad;
+  --color-csharp: #9b4993;
+  --color-dotnet: #512bd4;
+  --color-sql: #0078d4;
+  --color-bootstrap: #7952b3;
   --color-github: #181717;
   --color-github-glow: #475569;
   --color-github-hover-fg: #ffffff;
@@ -1573,7 +1581,7 @@ body.light-mode .about-description span:hover {
 }
 
 .skill-glow-html { background-color: #e34f26; }
-.skill-glow-css { background-color: #1572b6; }
+.skill-glow-css { background-color: var(--color-css); }
 .skill-glow-javascript { background-color: var(--color-javascript); }
 .skill-glow-jquery { background-color: var(--color-jquery); }
 .skill-glow-csharp { background-color: var(--color-csharp); }
@@ -1693,6 +1701,7 @@ body.light-mode .skill-card:hover .skill-circle p {
 }
 
 img.skill-icon {
+  display: block;
   width: 1em;
   height: 1em;
   object-fit: contain;
@@ -1712,7 +1721,7 @@ img.skill-icon {
 .skill-icon-github { font-size: 4.8rem; }
 
 .skill-icon-html { color: #e34f26; }
-.skill-icon-css { color: #1572b6; }
+.skill-icon-css { color: var(--color-css); }
 .skill-icon-javascript { color: var(--color-javascript); }
 .skill-icon-jquery { color: var(--color-jquery); }
 .skill-icon-csharp { color: var(--color-csharp); }
@@ -1739,7 +1748,7 @@ body.light-mode .skill-card:hover .skill-icon {
 .skill-card:hover .skill-circle-html::after { border-color: #e34f26; }
 
 .skill-card:hover .skill-circle-css,
-.skill-card:hover .skill-circle-css::after { border-color: #1572b6; }
+.skill-card:hover .skill-circle-css::after { border-color: var(--color-css); }
 
 .skill-card:hover .skill-circle-javascript,
 .skill-card:hover .skill-circle-javascript::after { border-color: var(--color-javascript); }
@@ -2206,7 +2215,7 @@ body.light-mode .project-tab-button.active {
 
 .technology-icon { font-size: 1.18rem; }
 .technology-icon-html { color: #e34c26; }
-.technology-icon-css { color: #1572b6; }
+.technology-icon-css { color: var(--color-css); }
 .technology-icon-javascript { color: var(--color-javascript); }
 .technology-icon-bootstrap { color: var(--color-bootstrap); }
 
