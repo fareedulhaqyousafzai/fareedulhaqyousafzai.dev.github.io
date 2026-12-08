@@ -2716,6 +2716,29 @@ body[data-aos-easing="ease-out-cubic"] [data-aos],
   transition-duration: 0.25s !important;
   transition-delay: 0s !important;
 }
+[data-aos="fade-down"] {
+  transform: translate3d(0, -28px, 0);
+}
+
+[data-aos="fade-left"] {
+  transform: translate3d(36px, 0, 0);
+}
+
+[data-aos="fade-up-right"] {
+  transform: translate3d(-28px, 28px, 0);
+}
+
+[data-aos="fade-up-left"] {
+  transform: translate3d(28px, 28px, 0);
+}
+
+[data-aos="zoom-in-up"] {
+  transform: translate3d(0, 32px, 0) scale(0.92);
+}
+
+[data-aos="zoom-in-left"] {
+  transform: translate3d(36px, 0, 0) scale(0.92);
+}
 
 @media (hover: hover) {
   .hero-card:hover::before {
