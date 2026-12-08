@@ -2689,11 +2689,30 @@ body.light-mode .footer-brand .brand-dot {
 }
 
 /* =========================================================
-15. DESKTOP-ONLY HOVER EXPANSION & AOS INSTANT HOVER
+15. SMOOTH AOS MOTION & DESKTOP HOVER EXPANSION
 ========================================================= */
-.hero-card.aos-animate,
-.about-card.aos-animate,
-.project-card.aos-animate {
+/* Subtle 32px glide instead of harsh 100px AOS jump */
+[data-aos="fade-up"] {
+  transform: translate3d(0, 32px, 0);
+}
+
+[data-aos="fade-right"] {
+  transform: translate3d(-36px, 0, 0);
+}
+
+[data-aos="zoom-in"] {
+  transform: scale(0.92);
+}
+
+body[data-aos-easing="ease-out-cubic"] [data-aos],
+[data-aos][data-aos][data-aos-easing="ease-out-cubic"] {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Instant hover-in / hover-out ONLY after AOS entrance finishes */
+.hero-card.hover-ready,
+.about-card.hover-ready,
+.project-card.hover-ready {
   transition-duration: 0.25s !important;
   transition-delay: 0s !important;
 }
