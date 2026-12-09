@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Fareed Ul Haq" />
+    <meta name="theme-color" content="#0f253d" />
 
     <!-- Primary Meta Tags -->
     <title>Fareed Ul Haq | Full Stack .NET Developer</title>
@@ -15,16 +16,32 @@
       name="keywords"
       content="Full Stack .NET Developer, .NET Developer, C#, .NET Core, ASP.NET Core, SQL Server, HTML, CSS, JavaScript, jQuery, Bootstrap, Portfolio, Karachi"
     />
+    <link rel="canonical" href="https://fareedulhaq.vercel.app/" />
 
     <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Fareed Ul Haq | Full Stack .NET Developer" />
     <meta
       property="og:description"
-      content="Explore my portfolio, .NET & front-end skills, and latest projects. Let's build scalable web applications together."
+      content="Explore my portfolio, .NET &amp; front-end skills, and latest projects. Let's build scalable web applications together."
     />
-    <meta property="og:image" content="assets/images/fareed-picture.webp" />
+    <meta
+      property="og:image"
+      content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp"
+    />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://fareedulhaq.vercel.app/" />
+
+    <!-- Twitter / X Preview -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fareed Ul Haq | Full Stack .NET Developer" />
+    <meta
+      name="twitter:description"
+      content="Full Stack .NET Developer specializing in C#, .NET Core, SQL Server, and modern responsive web apps."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp"
+    />
 
     <!-- Structured Data (JSON-LD SEO) -->
     <script type="application/ld+json">
@@ -34,6 +51,7 @@
         "name": "Fareed Ul Haq",
         "jobTitle": "Full Stack .NET Developer",
         "url": "https://fareedulhaq.vercel.app/",
+        "image": "https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Karachi",
@@ -53,39 +71,88 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='0.5' y='0.5' width='15' height='15' rx='2' fill='%23001e36' stroke='%2331a8ff' stroke-opacity='0.55' stroke-width='1'/%3E%3Cg shape-rendering='crispEdges' fill='%23ffffff'%3E%3Crect x='3' y='3' width='3' height='10'/%3E%3Crect x='3' y='3' width='7' height='2'/%3E%3Crect x='3' y='7' width='6' height='2'/%3E%3C/g%3E%3Ccircle cx='11.5' cy='11.5' r='1.5' fill='%2331a8ff'/%3E%3C/svg%3E"
     />
 
-    <!-- Google Fonts & Icon Libraries -->
+    <!-- Preconnect & LCP Image Preload -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="preload"
+      as="image"
+      href="assets/images/fareed-picture.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
+
+    <!-- Google Fonts (Only Required Weights) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Main Stylesheet (Render-Critical) -->
+    <link rel="stylesheet" href="mystyle.min.css" />
+
+    <!-- Non-Blocking Updated CDN Stylesheets (All via cdnjs) -->
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
     />
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
+    />
 
-    <!-- Main Minified Stylesheet -->
-    <link rel="stylesheet" href="mystyle.min.css" />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      />
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css"
+      />
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      />
+    </noscript>
   </head>
 
   <body>
+    <!-- Instant Theme Apply (Prevents Light/Dark Flash) -->
+    <script>
+      try {
+        if (localStorage.getItem("lightMode") === "true") {
+          document.body.classList.add("light-mode");
+        }
+      } catch (e) {}
+    </script>
+
     <!-- =======================================================
          PRELOADER OVERLAY
     ======================================================= -->
-    <div id="preloader" class="preloader">
+    <div id="preloader" class="preloader" aria-hidden="true">
       <div class="preloader-content">
         <div class="preloader-orbit">
           <div class="orbit-ring"></div>
           <div class="orbit-ring"></div>
-          <h2 class="preloader-logo">Fareed<span>.</span></h2>
+          <div class="preloader-logo">Fareed<span>.</span></div>
         </div>
         <div class="preloader-progress">
           <div class="preloader-progress-bar"></div>
@@ -100,7 +167,9 @@
          FLOATING NAVIGATION BAR
     ======================================================= -->
     <header class="navbar">
-      <div class="brand-logo">Fareed<span class="brand-dot">.</span></div>
+      <a href="#hero-section" class="brand-logo" aria-label="Fareed Ul Haq - Back to Top">
+        Fareed<span class="brand-dot">.</span>
+      </a>
 
       <nav aria-label="Main Navigation">
         <ul id="navigation-menu" class="navigation-list">
@@ -130,19 +199,21 @@
         <label class="theme-switch" for="theme-toggle" aria-label="Toggle Light Mode">
           <input id="theme-toggle" class="theme-toggle-input" type="checkbox" />
           <div class="theme-toggle-track">
-            <i class="fas fa-moon moon-icon" aria-hidden="true"></i>
-            <i class="fas fa-sun sun-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-moon moon-icon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun sun-icon" aria-hidden="true"></i>
           </div>
         </label>
 
-        <i
-          class="fas fa-bars mobile-menu-toggle"
+        <button
+          type="button"
+          class="mobile-menu-toggle"
           id="mobile-menu-toggle"
-          role="button"
-          tabindex="0"
           aria-label="Toggle Menu"
+          aria-controls="navigation-menu"
           aria-expanded="false"
-        ></i>
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
       </div>
     </header>
 
@@ -157,8 +228,8 @@
           data-aos-duration="750"
           data-aos-delay="100"
         >
-          <div class="hero-subtitle">
-            <span class="typing-text"></span><span class="typing-cursor">|</span>
+          <div class="hero-subtitle" aria-live="polite">
+            <span class="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
           </div>
           <h1 class="hero-title">Fareed Ul Haq</h1>
 
@@ -167,7 +238,6 @@
               <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Hire Me
             </a>
             <a
-              type="application/pdf"
               class="button-secondary"
               href="FareedUlHaq_FullStack_NETDeveloper.pdf"
               download="Fareed_Ul_Haq_CV.pdf"
@@ -190,6 +260,7 @@
             class="portrait-image"
             width="320"
             height="320"
+            decoding="async"
             fetchpriority="high"
           />
         </div>
@@ -432,8 +503,12 @@
               <div class="skill-circle skill-circle-sql">
                 <img
                   src="https://msicons.com/icons/server/microsoft-sql-server-2025.svg"
-                  alt="Microsoft SQL Server 2025"
+                  alt="Microsoft SQL Server"
                   class="skill-icon skill-icon-sql"
+                  width="46"
+                  height="46"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <p>SQL Server</p>
               </div>
@@ -476,8 +551,8 @@
            PROJECTS SECTION
       ======================================================= -->
       <section class="projects-section" id="projects-section">
-        <div class="ambient-glow ambient-glow-left"></div>
-        <div class="ambient-glow ambient-glow-right"></div>
+        <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
+        <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
 
         <div class="projects-container">
           <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">Projects</h2>
@@ -493,7 +568,7 @@
                 data-aos-anchor="#projects-track"
               >
                 <div class="browser-bar">
-                  <div class="browser-dots">
+                  <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
@@ -513,10 +588,13 @@
                 <div class="project-preview">
                   <img
                     src="assets/images/WanderLux.webp"
-                    alt="WanderLux Travel Website"
+                    alt="WanderLux Travel Website Preview"
+                    width="600"
+                    height="900"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <div class="preview-fade"></div>
+                  <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
                 <div class="project-content">
@@ -525,20 +603,20 @@
                     <span class="project-category">Travel &amp; Tourism</span>
                   </div>
 
-                  <div class="project-tabs" role="tablist">
+                  <div class="project-tabs" role="tablist" aria-label="WanderLux details">
                     <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
                     <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
                     <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview">
+                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
                       A responsive luxury travel landing page that replaces cluttered agency layouts with a clean, destination-focused UI built to inspire bookings.
                     </p>
-                    <p class="project-tab-panel" data-pane="role">
+                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
                       Built the complete frontend, structured the page layout, styled the interface, added JS interactivity, and ensured smooth responsiveness.
                     </p>
-                    <p class="project-tab-panel" data-pane="value">
+                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
                       Helps travel businesses present destinations professionally, elevate brand trust, and encourage visitors to explore tour packages.
                     </p>
                   </div>
@@ -579,7 +657,7 @@
                 data-aos-anchor="#projects-track"
               >
                 <div class="browser-bar">
-                  <div class="browser-dots">
+                  <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
@@ -599,10 +677,13 @@
                 <div class="project-preview">
                   <img
                     src="assets/images/Bazaar.webp"
-                    alt="Bazaar E-Commerce Website"
+                    alt="Bazaar E-Commerce Website Preview"
+                    width="600"
+                    height="900"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <div class="preview-fade"></div>
+                  <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
                 <div class="project-content">
@@ -611,20 +692,20 @@
                     <span class="project-category">E-Commerce Store</span>
                   </div>
 
-                  <div class="project-tabs" role="tablist">
+                  <div class="project-tabs" role="tablist" aria-label="Bazaar details">
                     <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
                     <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
                     <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview">
+                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
                       A structured e-commerce storefront across fashion, electronics, and home living, removing catalog clutter so shoppers browse effortlessly.
                     </p>
-                    <p class="project-tab-panel" data-pane="role">
+                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
                       Designed and coded the storefront frontend, organized multi-category product grids, and ensured consistent responsive behavior.
                     </p>
-                    <p class="project-tab-panel" data-pane="value">
+                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
                       Gives retail brands a clear, modern storefront that highlights products neatly and makes online discovery fast and user-friendly.
                     </p>
                   </div>
@@ -665,7 +746,7 @@
                 data-aos-anchor="#projects-track"
               >
                 <div class="browser-bar">
-                  <div class="browser-dots">
+                  <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
@@ -685,10 +766,13 @@
                 <div class="project-preview">
                   <img
                     src="assets/images/ZaiqaPasand.webp"
-                    alt="Zaiqa Pasand Restaurant Website"
+                    alt="Zaiqa Pasand Restaurant Website Preview"
+                    width="600"
+                    height="900"
                     loading="lazy"
+                    decoding="async"
                   />
-                  <div class="preview-fade"></div>
+                  <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
                 <div class="project-content">
@@ -697,20 +781,20 @@
                     <span class="project-category">Restaurant &amp; Menu</span>
                   </div>
 
-                  <div class="project-tabs" role="tablist">
+                  <div class="project-tabs" role="tablist" aria-label="Zaiqa Pasand details">
                     <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
                     <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
                     <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview">
+                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
                       A modern restaurant website with an organized digital menu and brand story, helping diners discover signature dishes and categories fast.
                     </p>
-                    <p class="project-tab-panel" data-pane="role">
+                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
                       Built the responsive landing layout, structured menu sections, and styled the full restaurant UI using Bootstrap and custom CSS.
                     </p>
-                    <p class="project-tab-panel" data-pane="value">
+                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
                       Helps restaurants showcase food offerings professionally, simplify menu browsing on mobile, and build a strong online identity.
                     </p>
                   </div>
@@ -789,7 +873,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="contact-card contact-card-whatsapp"
-              aria-label="WhatsApp"
+              aria-label="Message on WhatsApp"
             >
               <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
               <span>WhatsApp</span>
@@ -800,7 +884,7 @@
             <a
               href="mailto:fareedulhaqyousafzai@gmail.com"
               class="contact-card contact-card-email"
-              aria-label="Email Address"
+              aria-label="Send an Email"
             >
               <i class="fa-regular fa-envelope" aria-hidden="true"></i>
               <span>Email Me</span>
@@ -869,7 +953,9 @@
       >
         <p class="footer-copyright">
           &copy; <span id="current-year"></span>
-          <span class="footer-brand">Fareed<span class="brand-dot">.</span></span>
+          <a href="#hero-section" class="footer-brand">
+            Fareed<span class="brand-dot">.</span>
+          </a>
           All Rights Reserved.
         </p>
         <p class="footer-tagline">
@@ -895,8 +981,13 @@
       </button>
     </div>
 
-    <!-- Scripts -->
-    <script defer src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Deferred Scripts (Updated AOS via cdnjs) -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
     <script defer src="myscripts.min.js"></script>
   </body>
 </html>
