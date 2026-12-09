@@ -450,14 +450,14 @@ body.light-mode .brand-dot { text-shadow: none; }
   transition: all 0.25s ease;
 }
 .navigation-link:hover { color: var(--text-primary); background: var(--surface-pill-bg); border-color: var(--surface-pill-border); }
-body.light-mode .navigation-link:hover { color: var(--primary-deep); }
-.navigation-link.active-link {
-  color: var(--white);
-  background: linear-gradient(135deg, var(--primary-deep), var(--primary));
-  border-color: rgba(125, 211, 252, 0.55);
-  box-shadow: 0 4px 16px rgba(16, 149, 213, 0.38);
+body.light-mode .navigation-link:not(.active-link):hover {
+  color: var(--primary-deep);
 }
 
+.navigation-link.active-link:hover {
+  color: var(--white);
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+}
 .navigation-controls { display: flex; align-items: center; gap: 1.4rem; }
 .theme-switch { position: relative; display: inline-flex; align-items: center; }
 .theme-toggle-input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
