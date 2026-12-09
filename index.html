@@ -18,30 +18,24 @@
     />
     <link rel="canonical" href="https://fareedulhaq.vercel.app/" />
 
-    <!-- Open Graph / Social Preview -->
+    <!-- Open Graph / Social Preview (Absolute URLs Required) -->
     <meta property="og:title" content="Fareed Ul Haq | Full Stack .NET Developer" />
     <meta
       property="og:description"
-      content="Explore my portfolio, .NET &amp; front-end skills, and latest projects. Let's build scalable web applications together."
+      content="Explore my portfolio, .NET & front-end skills, and latest projects. Let's build scalable web applications together."
     />
-    <meta
-      property="og:image"
-      content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp"
-    />
+    <meta property="og:image" content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://fareedulhaq.vercel.app/" />
 
-    <!-- Twitter / X Preview -->
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fareed Ul Haq | Full Stack .NET Developer" />
     <meta
       name="twitter:description"
       content="Full Stack .NET Developer specializing in C#, .NET Core, SQL Server, and modern responsive web apps."
     />
-    <meta
-      name="twitter:image"
-      content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp"
-    />
+    <meta name="twitter:image" content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp" />
 
     <!-- Structured Data (JSON-LD SEO) -->
     <script type="application/ld+json">
@@ -71,7 +65,7 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='0.5' y='0.5' width='15' height='15' rx='2' fill='%23001e36' stroke='%2331a8ff' stroke-opacity='0.55' stroke-width='1'/%3E%3Cg shape-rendering='crispEdges' fill='%23ffffff'%3E%3Crect x='3' y='3' width='3' height='10'/%3E%3Crect x='3' y='3' width='7' height='2'/%3E%3Crect x='3' y='7' width='6' height='2'/%3E%3C/g%3E%3Ccircle cx='11.5' cy='11.5' r='1.5' fill='%2331a8ff'/%3E%3C/svg%3E"
     />
 
-    <!-- Preconnect & LCP Image Preload -->
+    <!-- Preconnect & Critical Preloads -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
@@ -79,63 +73,41 @@
       rel="preload"
       as="image"
       href="assets/images/fareed-picture.webp"
-      type="image/webp"
       fetchpriority="high"
     />
 
-    <!-- Google Fonts (Only Required Weights) -->
+    <!-- Optimized Google Fonts (Only Required Weights) -->
     <link
       href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Main Stylesheet (Render-Critical) -->
-    <link rel="stylesheet" href="mystyle.min.css" />
-
-    <!-- Non-Blocking Updated CDN Stylesheets (All via cdnjs) -->
+    <!-- Updated & Consolidated CDNs (Single Cloudflare Edge Origin) -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
-      media="print"
-      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
-      media="print"
-      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
-      media="print"
-      onload="this.media='all'"
     />
 
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-      />
-      <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css"
-      />
-      <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
-      />
-    </noscript>
+    <!-- Main Minified Stylesheet -->
+    <link rel="stylesheet" href="mystyle.min.css" />
   </head>
 
   <body>
-    <!-- Instant Theme Apply (Prevents Light/Dark Flash) -->
+    <!-- Instant Theme Apply (Prevents Light/Dark Mode Flash) -->
     <script>
       try {
         if (localStorage.getItem("lightMode") === "true") {
@@ -152,7 +124,7 @@
         <div class="preloader-orbit">
           <div class="orbit-ring"></div>
           <div class="orbit-ring"></div>
-          <div class="preloader-logo">Fareed<span>.</span></div>
+          <p class="preloader-logo">Fareed<span>.</span></p>
         </div>
         <div class="preloader-progress">
           <div class="preloader-progress-bar"></div>
@@ -167,7 +139,7 @@
          FLOATING NAVIGATION BAR
     ======================================================= -->
     <header class="navbar">
-      <a href="#hero-section" class="brand-logo" aria-label="Fareed Ul Haq - Back to Top">
+      <a href="#hero-section" class="brand-logo" aria-label="Fareed Ul Haq - Back to top">
         Fareed<span class="brand-dot">.</span>
       </a>
 
@@ -198,10 +170,10 @@
       <div class="navigation-controls">
         <label class="theme-switch" for="theme-toggle" aria-label="Toggle Light Mode">
           <input id="theme-toggle" class="theme-toggle-input" type="checkbox" />
-          <div class="theme-toggle-track">
+          <span class="theme-toggle-track">
             <i class="fa-solid fa-moon moon-icon" aria-hidden="true"></i>
             <i class="fa-solid fa-sun sun-icon" aria-hidden="true"></i>
-          </div>
+          </span>
         </label>
 
         <button
@@ -209,8 +181,8 @@
           class="mobile-menu-toggle"
           id="mobile-menu-toggle"
           aria-label="Toggle Menu"
-          aria-controls="navigation-menu"
           aria-expanded="false"
+          aria-controls="navigation-menu"
         >
           <i class="fa-solid fa-bars" aria-hidden="true"></i>
         </button>
@@ -222,14 +194,9 @@
            HERO SECTION
       ======================================================= -->
       <section class="hero-section" id="hero-section">
-        <div
-          class="hero-card"
-          data-aos="fade-right"
-          data-aos-duration="750"
-          data-aos-delay="100"
-        >
+        <div class="hero-card" data-aos="fade-right" data-aos-delay="100">
           <div class="hero-subtitle" aria-live="polite">
-            <span class="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+            <span class="typing-text">Building Fast Websites!</span><span class="typing-cursor" aria-hidden="true">|</span>
           </div>
           <h1 class="hero-title">Fareed Ul Haq</h1>
 
@@ -238,6 +205,7 @@
               <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Hire Me
             </a>
             <a
+              type="application/pdf"
               class="button-secondary"
               href="FareedUlHaq_FullStack_NETDeveloper.pdf"
               download="Fareed_Ul_Haq_CV.pdf"
@@ -247,21 +215,16 @@
           </div>
         </div>
 
-        <div
-          class="hero-portrait"
-          data-aos="zoom-in-left"
-          data-aos-duration="800"
-          data-aos-delay="250"
-        >
-          <div class="portrait-backdrop"></div>
+        <div class="hero-portrait" data-aos="zoom-in-left" data-aos-delay="220">
+          <div class="portrait-backdrop" aria-hidden="true"></div>
           <img
             src="assets/images/fareed-picture.webp"
             alt="Fareed Ul Haq - Full Stack .NET Developer"
             class="portrait-image"
             width="320"
             height="320"
-            decoding="async"
             fetchpriority="high"
+            decoding="async"
           />
         </div>
 
@@ -273,20 +236,14 @@
       ======================================================= -->
       <section class="about-section" id="about-section">
         <div class="about-container">
-          <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">About</h2>
+          <h2 class="section-title" data-aos="fade-down">About</h2>
 
-          <div
-            class="about-card"
-            data-aos="zoom-in-up"
-            data-aos-duration="700"
-            data-aos-delay="100"
-          >
+          <div class="about-card" data-aos="zoom-in-up" data-aos-delay="100">
             <!-- Left Column: Biography -->
             <div
               class="about-biography"
               data-aos="fade-right"
-              data-aos-duration="650"
-              data-aos-delay="250"
+              data-aos-delay="200"
               data-aos-anchor=".about-card"
             >
               <h3 class="about-role-title">
@@ -306,8 +263,7 @@
             <div
               class="about-services"
               data-aos="fade-left"
-              data-aos-duration="650"
-              data-aos-delay="350"
+              data-aos-delay="300"
               data-aos-anchor=".about-card"
             >
               <span class="services-label">What I Build</span>
@@ -360,8 +316,7 @@
             <div
               class="availability-banner"
               data-aos="fade-up"
-              data-aos-duration="600"
-              data-aos-delay="450"
+              data-aos-delay="380"
               data-aos-anchor=".about-card"
             >
               <div class="availability-content">
@@ -377,18 +332,17 @@
            EDUCATION SECTION
       ======================================================= -->
       <section class="education-section" id="education-section">
-        <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">Education</h2>
+        <h2 class="section-title" data-aos="fade-down">Education</h2>
 
         <div class="education-timeline">
           <article
             class="timeline-item"
             data-aos="fade-right"
-            data-aos-duration="700"
             data-aos-delay="100"
             data-aos-anchor=".education-timeline"
           >
-            <div class="timeline-badge">
-              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <div class="timeline-badge" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
             </div>
             <div class="timeline-card">
               <div class="timeline-header">
@@ -409,12 +363,11 @@
           <article
             class="timeline-item"
             data-aos="fade-left"
-            data-aos-duration="700"
-            data-aos-delay="250"
+            data-aos-delay="220"
             data-aos-anchor=".education-timeline"
           >
-            <div class="timeline-badge">
-              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <div class="timeline-badge" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
             </div>
             <div class="timeline-card">
               <div class="timeline-header">
@@ -434,12 +387,12 @@
            SKILLS SECTION (10 FULL-STACK SKILLS)
       ======================================================= -->
       <section class="skills-section" id="skills-section">
-        <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">Skills</h2>
+        <h2 class="section-title" data-aos="fade-down">Skills</h2>
 
         <div class="skills-grid">
-          <div class="skill-item" data-aos="zoom-in" data-aos-duration="550" data-aos-delay="50" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in" data-aos-delay="50" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-html"></div>
+              <div class="skill-glow skill-glow-html" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-html">
                 <i class="fa-brands fa-html5 skill-icon skill-icon-html" aria-hidden="true"></i>
                 <p>HTML</p>
@@ -447,9 +400,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in" data-aos-duration="550" data-aos-delay="100" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in" data-aos-delay="100" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-css"></div>
+              <div class="skill-glow skill-glow-css" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-css">
                 <i class="fa-brands fa-css3-alt skill-icon skill-icon-css" aria-hidden="true"></i>
                 <p>CSS</p>
@@ -457,9 +410,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in" data-aos-duration="550" data-aos-delay="150" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in" data-aos-delay="150" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-javascript"></div>
+              <div class="skill-glow skill-glow-javascript" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-javascript">
                 <i class="fa-brands fa-js skill-icon skill-icon-javascript" aria-hidden="true"></i>
                 <p>JavaScript</p>
@@ -467,9 +420,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in" data-aos-duration="550" data-aos-delay="200" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in" data-aos-delay="200" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-jquery"></div>
+              <div class="skill-glow skill-glow-jquery" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-jquery">
                 <i class="devicon-jquery-plain skill-icon skill-icon-jquery" aria-hidden="true"></i>
                 <p>jQuery</p>
@@ -477,9 +430,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in" data-aos-duration="550" data-aos-delay="250" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in" data-aos-delay="250" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-csharp"></div>
+              <div class="skill-glow skill-glow-csharp" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-csharp">
                 <i class="devicon-csharp-plain skill-icon skill-icon-csharp" aria-hidden="true"></i>
                 <p>C#</p>
@@ -487,9 +440,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in-up" data-aos-duration="550" data-aos-delay="150" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="150" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-dotnet"></div>
+              <div class="skill-glow skill-glow-dotnet" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-dotnet">
                 <i class="devicon-dotnetcore-plain skill-icon skill-icon-dotnet" aria-hidden="true"></i>
                 <p>.NET Core</p>
@@ -497,9 +450,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in-up" data-aos-duration="550" data-aos-delay="200" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="200" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-sql"></div>
+              <div class="skill-glow skill-glow-sql" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-sql">
                 <img
                   src="https://msicons.com/icons/server/microsoft-sql-server-2025.svg"
@@ -515,9 +468,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in-up" data-aos-duration="550" data-aos-delay="250" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="250" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-bootstrap"></div>
+              <div class="skill-glow skill-glow-bootstrap" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-bootstrap">
                 <i class="fa-brands fa-bootstrap skill-icon skill-icon-bootstrap" aria-hidden="true"></i>
                 <p>Bootstrap</p>
@@ -525,9 +478,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in-up" data-aos-duration="550" data-aos-delay="300" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="300" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-git"></div>
+              <div class="skill-glow skill-glow-git" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-git">
                 <i class="fa-brands fa-git-alt skill-icon skill-icon-git" aria-hidden="true"></i>
                 <p>Git</p>
@@ -535,9 +488,9 @@
             </div>
           </div>
 
-          <div class="skill-item" data-aos="zoom-in-up" data-aos-duration="550" data-aos-delay="350" data-aos-anchor=".skills-grid">
+          <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="350" data-aos-anchor=".skills-grid">
             <div class="skill-card">
-              <div class="skill-glow skill-glow-github"></div>
+              <div class="skill-glow skill-glow-github" aria-hidden="true"></div>
               <div class="skill-circle skill-circle-github">
                 <i class="fa-brands fa-github skill-icon skill-icon-github" aria-hidden="true"></i>
                 <p>GitHub</p>
@@ -555,7 +508,7 @@
         <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
 
         <div class="projects-container">
-          <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">Projects</h2>
+          <h2 class="section-title" data-aos="fade-down">Projects</h2>
 
           <div class="projects-carousel">
             <div class="projects-track" id="projects-track">
@@ -563,7 +516,6 @@
               <article
                 class="project-card"
                 data-aos="fade-right"
-                data-aos-duration="700"
                 data-aos-delay="100"
                 data-aos-anchor="#projects-track"
               >
@@ -652,7 +604,6 @@
               <article
                 class="project-card"
                 data-aos="zoom-in-up"
-                data-aos-duration="700"
                 data-aos-delay="200"
                 data-aos-anchor="#projects-track"
               >
@@ -741,7 +692,6 @@
               <article
                 class="project-card"
                 data-aos="fade-left"
-                data-aos-duration="700"
                 data-aos-delay="300"
                 data-aos-anchor="#projects-track"
               >
@@ -864,23 +814,23 @@
            CONTACT SECTION
       ======================================================= -->
       <section class="contact-section" id="contact-section">
-        <h2 class="section-title" data-aos="fade-down" data-aos-duration="600">Let's Connect</h2>
+        <h2 class="section-title" data-aos="fade-down" data-aos-offset="90">Let's Connect</h2>
 
         <div class="contact-grid">
-          <div data-aos="fade-up-right" data-aos-duration="600" data-aos-delay="50" data-aos-anchor=".contact-grid">
+          <div data-aos="fade-up-right" data-aos-delay="50" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <a
               href="https://wa.me/923306415111"
               target="_blank"
               rel="noopener noreferrer"
               class="contact-card contact-card-whatsapp"
-              aria-label="Message on WhatsApp"
+              aria-label="Chat on WhatsApp"
             >
               <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
               <span>WhatsApp</span>
             </a>
           </div>
 
-          <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="150" data-aos-anchor=".contact-grid">
+          <div data-aos="fade-up" data-aos-delay="130" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <a
               href="mailto:fareedulhaqyousafzai@gmail.com"
               class="contact-card contact-card-email"
@@ -891,7 +841,7 @@
             </a>
           </div>
 
-          <div data-aos="zoom-in" data-aos-duration="600" data-aos-delay="250" data-aos-anchor=".contact-grid">
+          <div data-aos="zoom-in" data-aos-delay="210" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <a
               href="https://github.com/fareedulhaqyousafzai"
               target="_blank"
@@ -904,7 +854,7 @@
             </a>
           </div>
 
-          <div data-aos="fade-up" data-aos-duration="600" data-aos-delay="350" data-aos-anchor=".contact-grid">
+          <div data-aos="fade-up" data-aos-delay="290" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <a
               href="https://www.linkedin.com/in/fareedulhaqyousafzai/"
               target="_blank"
@@ -917,7 +867,7 @@
             </a>
           </div>
 
-          <div data-aos="fade-up-left" data-aos-duration="600" data-aos-delay="450" data-aos-anchor=".contact-grid">
+          <div data-aos="fade-up-left" data-aos-delay="370" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <div class="contact-card contact-card-location">
               <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
               <span>Karachi, Pakistan</span>
@@ -936,7 +886,6 @@
         class="scroll-top-button"
         title="Go to top"
         data-aos="zoom-in"
-        data-aos-duration="500"
         data-aos-delay="50"
         data-aos-offset="20"
         aria-label="Scroll to top"
@@ -947,15 +896,12 @@
       <div
         class="footer-content"
         data-aos="fade-up"
-        data-aos-duration="600"
-        data-aos-delay="150"
+        data-aos-delay="120"
         data-aos-offset="20"
       >
         <p class="footer-copyright">
           &copy; <span id="current-year"></span>
-          <a href="#hero-section" class="footer-brand">
-            Fareed<span class="brand-dot">.</span>
-          </a>
+          <a href="#hero-section" class="footer-brand">Fareed<span class="brand-dot">.</span></a>
           All Rights Reserved.
         </p>
         <p class="footer-tagline">
@@ -981,7 +927,7 @@
       </button>
     </div>
 
-    <!-- Deferred Scripts (Updated AOS via cdnjs) -->
+    <!-- Scripts (Same Preconnected Cloudflare CDN) -->
     <script
       defer
       src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
