@@ -148,7 +148,13 @@ body.light-mode {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }
 
 img,
@@ -181,6 +187,7 @@ body::-webkit-scrollbar {
 
 body {
   position: relative;
+  font-family: "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background-color: var(--site-bg-mid);
   color: var(--text-primary);
   overflow-x: clip;
