@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Fareed Ul Haq" />
-    <meta name="theme-color" content="#0f253d" />
+    <meta name="theme-color" content="#0f253d" id="meta-theme-color" />
 
     <!-- Primary Meta Tags -->
     <title>Fareed Ul Haq | Full Stack .NET Developer</title>
@@ -18,11 +18,11 @@
     />
     <link rel="canonical" href="https://fareedulhaq.vercel.app/" />
 
-    <!-- Open Graph / Social Preview (Absolute URLs Required) -->
+    <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Fareed Ul Haq | Full Stack .NET Developer" />
     <meta
       property="og:description"
-      content="Explore my portfolio, .NET & front-end skills, and latest projects. Let's build scalable web applications together."
+      content="Explore my portfolio, .NET &amp; front-end skills, and latest projects. Let's build scalable web applications together."
     />
     <meta property="og:image" content="https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp" />
     <meta property="og:type" content="website" />
@@ -46,11 +46,7 @@
         "jobTitle": "Full Stack .NET Developer",
         "url": "https://fareedulhaq.vercel.app/",
         "image": "https://fareedulhaq.vercel.app/assets/images/fareed-picture.webp",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Karachi",
-          "addressCountry": "Pakistan"
-        },
+        "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "Pakistan" },
         "sameAs": [
           "https://www.linkedin.com/in/fareedulhaqyousafzai/",
           "https://github.com/fareedulhaqyousafzai"
@@ -69,41 +65,49 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-    <link
-      rel="preload"
-      as="image"
-      href="assets/images/fareed-picture.webp"
-      fetchpriority="high"
-    />
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+    <link rel="preload" as="image" href="assets/images/fareed-picture.webp" type="image/webp" fetchpriority="high" />
 
-    <!-- Optimized Google Fonts (Only Required Weights) -->
+    <!-- Main Critical Stylesheet -->
+    <link rel="stylesheet" href="mystyle.min.css" />
+
+    <!-- Non-Blocking Fonts & Latest CDNs (Single Cloudflare Edge Origin) -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
-
-    <!-- Updated & Consolidated CDNs (Single Cloudflare Edge Origin) -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
     />
-
-    <!-- Main Minified Stylesheet -->
-    <link rel="stylesheet" href="mystyle.min.css" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.18.0/devicon.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </noscript>
   </head>
 
   <body>
@@ -112,13 +116,13 @@
       try {
         if (localStorage.getItem("lightMode") === "true") {
           document.body.classList.add("light-mode");
+          var m = document.getElementById("meta-theme-color");
+          if (m) m.setAttribute("content", "#f8fbff");
         }
       } catch (e) {}
     </script>
 
-    <!-- =======================================================
-         PRELOADER OVERLAY
-    ======================================================= -->
+    <!-- PRELOADER -->
     <div id="preloader" class="preloader" aria-hidden="true">
       <div class="preloader-content">
         <div class="preloader-orbit">
@@ -126,18 +130,12 @@
           <div class="orbit-ring"></div>
           <p class="preloader-logo">Fareed<span>.</span></p>
         </div>
-        <div class="preloader-progress">
-          <div class="preloader-progress-bar"></div>
-        </div>
-        <div class="preloader-wave">
-          <span></span><span></span><span></span>
-        </div>
+        <div class="preloader-progress"><div class="preloader-progress-bar"></div></div>
+        <div class="preloader-wave"><span></span><span></span><span></span></div>
       </div>
     </div>
 
-    <!-- =======================================================
-         FLOATING NAVIGATION BAR
-    ======================================================= -->
+    <!-- NAVIGATION BAR -->
     <header class="navbar">
       <a href="#hero-section" class="brand-logo" aria-label="Fareed Ul Haq - Back to top">
         Fareed<span class="brand-dot">.</span>
@@ -145,28 +143,15 @@
 
       <nav aria-label="Main Navigation">
         <ul id="navigation-menu" class="navigation-list">
-          <li class="navigation-item">
-            <a class="navigation-link active-link" href="#hero-section" aria-current="page">Home</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#about-section">About</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#education-section">Education</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#skills-section">Skills</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#projects-section">Projects</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#contact-section">Contact</a>
-          </li>
+          <li class="navigation-item"><a class="navigation-link active-link" href="#hero-section" aria-current="page">Home</a></li>
+          <li class="navigation-item"><a class="navigation-link" href="#about-section">About</a></li>
+          <li class="navigation-item"><a class="navigation-link" href="#education-section">Education</a></li>
+          <li class="navigation-item"><a class="navigation-link" href="#skills-section">Skills</a></li>
+          <li class="navigation-item"><a class="navigation-link" href="#projects-section">Projects</a></li>
+          <li class="navigation-item"><a class="navigation-link" href="#contact-section">Contact</a></li>
         </ul>
       </nav>
 
-      <!-- Theme Switch & Mobile/Tablet Menu Toggle -->
       <div class="navigation-controls">
         <label class="theme-switch" for="theme-toggle" aria-label="Toggle Light Mode">
           <input id="theme-toggle" class="theme-toggle-input" type="checkbox" />
@@ -190,9 +175,7 @@
     </header>
 
     <main>
-      <!-- =======================================================
-           HERO SECTION
-      ======================================================= -->
+      <!-- HERO SECTION -->
       <section class="hero-section" id="hero-section">
         <div class="hero-card" data-aos="fade-right" data-aos-delay="100">
           <div class="hero-subtitle" aria-live="polite">
@@ -224,50 +207,31 @@
             width="320"
             height="320"
             fetchpriority="high"
-            decoding="async"
+            decoding="sync"
           />
         </div>
 
         <div class="hero-horizon-line" aria-hidden="true"></div>
       </section>
 
-      <!-- =======================================================
-           ABOUT SECTION
-      ======================================================= -->
+      <!-- ABOUT SECTION -->
       <section class="about-section" id="about-section">
         <div class="about-container">
           <h2 class="section-title" data-aos="fade-down">About</h2>
 
           <div class="about-card" data-aos="zoom-in-up" data-aos-delay="100">
-            <!-- Left Column: Biography -->
-            <div
-              class="about-biography"
-              data-aos="fade-right"
-              data-aos-delay="200"
-              data-aos-anchor=".about-card"
-            >
-              <h3 class="about-role-title">
-                <span>Full Stack .NET Developer</span>
-              </h3>
-
+            <div class="about-biography" data-aos="fade-right" data-aos-delay="200" data-aos-anchor=".about-card">
+              <h3 class="about-role-title"><span>Full Stack .NET Developer</span></h3>
               <p class="about-description">
                 I build clean, responsive, and scalable web applications—combining modern UIs with reliable back-end logic across mobile, tablet, and desktop.
               </p>
-
               <p class="about-description">
                 My stack pairs <span>HTML</span>, <span>CSS</span>, <span>JavaScript</span>, <span>jQuery</span>, and <span>Bootstrap</span> with <span>C#</span>, <span>.NET Core</span>, and <span>SQL Server</span>, managed via <span>Git</span> and <span>GitHub</span>.
               </p>
             </div>
 
-            <!-- Right Column: Services -->
-            <div
-              class="about-services"
-              data-aos="fade-left"
-              data-aos-delay="300"
-              data-aos-anchor=".about-card"
-            >
+            <div class="about-services" data-aos="fade-left" data-aos-delay="300" data-aos-anchor=".about-card">
               <span class="services-label">What I Build</span>
-
               <div class="services-list">
                 <div class="service-item">
                   <div class="service-icon" aria-hidden="true">
@@ -312,13 +276,7 @@
               </div>
             </div>
 
-            <!-- Bottom Availability Status -->
-            <div
-              class="availability-banner"
-              data-aos="fade-up"
-              data-aos-delay="380"
-              data-aos-anchor=".about-card"
-            >
+            <div class="availability-banner" data-aos="fade-up" data-aos-delay="380" data-aos-anchor=".about-card">
               <div class="availability-content">
                 <span class="availability-indicator" aria-hidden="true"></span>
                 <span>Open to Full Stack .NET Developer roles and freelance projects</span>
@@ -328,52 +286,28 @@
         </div>
       </section>
 
-      <!-- =======================================================
-           EDUCATION SECTION
-      ======================================================= -->
+      <!-- EDUCATION SECTION -->
       <section class="education-section" id="education-section">
         <h2 class="section-title" data-aos="fade-down">Education</h2>
 
         <div class="education-timeline">
-          <article
-            class="timeline-item"
-            data-aos="fade-right"
-            data-aos-delay="100"
-            data-aos-anchor=".education-timeline"
-          >
-            <div class="timeline-badge" aria-hidden="true">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </div>
+          <article class="timeline-item" data-aos="fade-right" data-aos-delay="100" data-aos-anchor=".education-timeline">
+            <div class="timeline-badge" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
             <div class="timeline-card">
               <div class="timeline-header">
-                <h3 class="timeline-title">
-                  Advanced Diploma in Software Engineering (ADSE)
-                </h3>
+                <h3 class="timeline-title">Advanced Diploma in Software Engineering (ADSE)</h3>
                 <span class="timeline-year">2024</span>
               </div>
-              <h4 class="timeline-subtitle">
-                ACCP Prime, Aptech Certified Computer Professional
-              </h4>
-              <p class="timeline-text">
-                Aptech Computer Education, North Nazimabad Center
-              </p>
+              <h4 class="timeline-subtitle">ACCP Prime, Aptech Certified Computer Professional</h4>
+              <p class="timeline-text">Aptech Computer Education, North Nazimabad Center</p>
             </div>
           </article>
 
-          <article
-            class="timeline-item"
-            data-aos="fade-left"
-            data-aos-delay="220"
-            data-aos-anchor=".education-timeline"
-          >
-            <div class="timeline-badge" aria-hidden="true">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </div>
+          <article class="timeline-item" data-aos="fade-left" data-aos-delay="220" data-aos-anchor=".education-timeline">
+            <div class="timeline-badge" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
             <div class="timeline-card">
               <div class="timeline-header">
-                <h3 class="timeline-title">
-                  Diploma of Associate Engineering (DAE)
-                </h3>
+                <h3 class="timeline-title">Diploma of Associate Engineering (DAE)</h3>
                 <span class="timeline-year">2023</span>
               </div>
               <h4 class="timeline-subtitle">Computer Information Technology</h4>
@@ -383,126 +317,45 @@
         </div>
       </section>
 
-      <!-- =======================================================
-           SKILLS SECTION (10 FULL-STACK SKILLS)
-      ======================================================= -->
+      <!-- SKILLS SECTION -->
       <section class="skills-section" id="skills-section">
         <h2 class="section-title" data-aos="fade-down">Skills</h2>
 
         <div class="skills-grid">
           <div class="skill-item" data-aos="zoom-in" data-aos-delay="50" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-html" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-html">
-                <i class="fa-brands fa-html5 skill-icon skill-icon-html" aria-hidden="true"></i>
-                <p>HTML</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-html" aria-hidden="true"></div><div class="skill-circle skill-circle-html"><i class="fa-brands fa-html5 skill-icon skill-icon-html" aria-hidden="true"></i><p>HTML</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in" data-aos-delay="100" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-css" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-css">
-                <i class="fa-brands fa-css3-alt skill-icon skill-icon-css" aria-hidden="true"></i>
-                <p>CSS</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-css" aria-hidden="true"></div><div class="skill-circle skill-circle-css"><i class="fa-brands fa-css3-alt skill-icon skill-icon-css" aria-hidden="true"></i><p>CSS</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in" data-aos-delay="150" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-javascript" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-javascript">
-                <i class="fa-brands fa-js skill-icon skill-icon-javascript" aria-hidden="true"></i>
-                <p>JavaScript</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-javascript" aria-hidden="true"></div><div class="skill-circle skill-circle-javascript"><i class="fa-brands fa-js skill-icon skill-icon-javascript" aria-hidden="true"></i><p>JavaScript</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in" data-aos-delay="200" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-jquery" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-jquery">
-                <i class="devicon-jquery-plain skill-icon skill-icon-jquery" aria-hidden="true"></i>
-                <p>jQuery</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-jquery" aria-hidden="true"></div><div class="skill-circle skill-circle-jquery"><i class="devicon-jquery-plain skill-icon skill-icon-jquery" aria-hidden="true"></i><p>jQuery</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in" data-aos-delay="250" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-csharp" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-csharp">
-                <i class="devicon-csharp-plain skill-icon skill-icon-csharp" aria-hidden="true"></i>
-                <p>C#</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-csharp" aria-hidden="true"></div><div class="skill-circle skill-circle-csharp"><i class="devicon-csharp-plain skill-icon skill-icon-csharp" aria-hidden="true"></i><p>C#</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="150" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-dotnet" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-dotnet">
-                <i class="devicon-dotnetcore-plain skill-icon skill-icon-dotnet" aria-hidden="true"></i>
-                <p>.NET Core</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-dotnet" aria-hidden="true"></div><div class="skill-circle skill-circle-dotnet"><i class="devicon-dotnetcore-plain skill-icon skill-icon-dotnet" aria-hidden="true"></i><p>.NET Core</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="200" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-sql" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-sql">
-                <img
-                  src="https://msicons.com/icons/server/microsoft-sql-server-2025.svg"
-                  alt="Microsoft SQL Server"
-                  class="skill-icon skill-icon-sql"
-                  width="46"
-                  height="46"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <p>SQL Server</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-sql" aria-hidden="true"></div><div class="skill-circle skill-circle-sql"><i class="devicon-microsoftsqlserver-plain skill-icon skill-icon-sql" aria-hidden="true"></i><p>SQL Server</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="250" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-bootstrap" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-bootstrap">
-                <i class="fa-brands fa-bootstrap skill-icon skill-icon-bootstrap" aria-hidden="true"></i>
-                <p>Bootstrap</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-bootstrap" aria-hidden="true"></div><div class="skill-circle skill-circle-bootstrap"><i class="fa-brands fa-bootstrap skill-icon skill-icon-bootstrap" aria-hidden="true"></i><p>Bootstrap</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="300" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-git" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-git">
-                <i class="fa-brands fa-git-alt skill-icon skill-icon-git" aria-hidden="true"></i>
-                <p>Git</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-git" aria-hidden="true"></div><div class="skill-circle skill-circle-git"><i class="fa-brands fa-git-alt skill-icon skill-icon-git" aria-hidden="true"></i><p>Git</p></div></div>
           </div>
-
           <div class="skill-item" data-aos="zoom-in-up" data-aos-delay="350" data-aos-anchor=".skills-grid">
-            <div class="skill-card">
-              <div class="skill-glow skill-glow-github" aria-hidden="true"></div>
-              <div class="skill-circle skill-circle-github">
-                <i class="fa-brands fa-github skill-icon skill-icon-github" aria-hidden="true"></i>
-                <p>GitHub</p>
-              </div>
-            </div>
+            <div class="skill-card"><div class="skill-glow skill-glow-github" aria-hidden="true"></div><div class="skill-circle skill-circle-github"><i class="fa-brands fa-github skill-icon skill-icon-github" aria-hidden="true"></i><p>GitHub</p></div></div>
           </div>
         </div>
       </section>
 
-      <!-- =======================================================
-           PROJECTS SECTION
-      ======================================================= -->
+      <!-- PROJECTS SECTION -->
       <section class="projects-section" id="projects-section">
         <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
         <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
@@ -513,39 +366,21 @@
           <div class="projects-carousel">
             <div class="projects-track" id="projects-track">
               <!-- Project 01: WanderLux -->
-              <article
-                class="project-card"
-                data-aos="fade-right"
-                data-aos-delay="100"
-                data-aos-anchor="#projects-track"
-              >
+              <article class="project-card" data-aos="fade-right" data-aos-delay="100" data-aos-anchor="#projects-track">
                 <div class="browser-bar">
                   <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
                   </div>
-                  <a
-                    href="https://fareedulhaqyousafzai.github.io/WanderLux/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="browser-address"
-                    title="Open Live Website"
-                  >
+                  <a href="https://fareedulhaqyousafzai.github.io/WanderLux/" target="_blank" rel="noopener noreferrer" class="browser-address" title="Open Live Website">
                     <i class="fa-solid fa-globe" aria-hidden="true"></i>
                     <span>fareedulhaqyousafzai.github.io/WanderLux</span>
                   </a>
                 </div>
 
                 <div class="project-preview">
-                  <img
-                    src="assets/images/WanderLux.webp"
-                    alt="WanderLux Travel Website Preview"
-                    width="600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <img src="assets/images/WanderLux.webp" alt="WanderLux Travel Website Preview" width="600" height="900" loading="lazy" decoding="async" />
                   <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
@@ -556,19 +391,19 @@
                   </div>
 
                   <div class="project-tabs" role="tablist" aria-label="WanderLux details">
-                    <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-                    <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
-                    <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
+                    <button type="button" id="wl-t1" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true" aria-controls="wl-p1">Overview</button>
+                    <button type="button" id="wl-t2" class="project-tab-button" data-tab="role" role="tab" aria-selected="false" aria-controls="wl-p2" tabindex="-1">My Role</button>
+                    <button type="button" id="wl-t3" class="project-tab-button" data-tab="value" role="tab" aria-selected="false" aria-controls="wl-p3" tabindex="-1">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
+                    <p id="wl-p1" class="project-tab-panel active" data-pane="overview" role="tabpanel" aria-labelledby="wl-t1">
                       A responsive luxury travel landing page that replaces cluttered agency layouts with a clean, destination-focused UI built to inspire bookings.
                     </p>
-                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
+                    <p id="wl-p2" class="project-tab-panel" data-pane="role" role="tabpanel" aria-labelledby="wl-t2" hidden>
                       Built the complete frontend, structured the page layout, styled the interface, added JS interactivity, and ensured smooth responsiveness.
                     </p>
-                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
+                    <p id="wl-p3" class="project-tab-panel" data-pane="value" role="tabpanel" aria-labelledby="wl-t3" hidden>
                       Helps travel businesses present destinations professionally, elevate brand trust, and encourage visitors to explore tour packages.
                     </p>
                   </div>
@@ -580,20 +415,10 @@
                   </div>
 
                   <div class="project-links">
-                    <a
-                      href="https://fareedulhaqyousafzai.github.io/WanderLux/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-live"
-                    >
+                    <a href="https://fareedulhaqyousafzai.github.io/WanderLux/" target="_blank" rel="noopener noreferrer" class="project-button-live">
                       <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
                     </a>
-                    <a
-                      href="https://github.com/fareedulhaqyousafzai/WanderLux"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-code"
-                    >
+                    <a href="https://github.com/fareedulhaqyousafzai/WanderLux" target="_blank" rel="noopener noreferrer" class="project-button-code">
                       <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
                     </a>
                   </div>
@@ -601,39 +426,21 @@
               </article>
 
               <!-- Project 02: Bazaar -->
-              <article
-                class="project-card"
-                data-aos="zoom-in-up"
-                data-aos-delay="200"
-                data-aos-anchor="#projects-track"
-              >
+              <article class="project-card" data-aos="zoom-in-up" data-aos-delay="200" data-aos-anchor="#projects-track">
                 <div class="browser-bar">
                   <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
                   </div>
-                  <a
-                    href="https://fareedulhaqyousafzai.github.io/Bazaar/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="browser-address"
-                    title="Open Live Website"
-                  >
+                  <a href="https://fareedulhaqyousafzai.github.io/Bazaar/" target="_blank" rel="noopener noreferrer" class="browser-address" title="Open Live Website">
                     <i class="fa-solid fa-globe" aria-hidden="true"></i>
                     <span>fareedulhaqyousafzai.github.io/Bazaar</span>
                   </a>
                 </div>
 
                 <div class="project-preview">
-                  <img
-                    src="assets/images/Bazaar.webp"
-                    alt="Bazaar E-Commerce Website Preview"
-                    width="600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <img src="assets/images/Bazaar.webp" alt="Bazaar E-Commerce Website Preview" width="600" height="900" loading="lazy" decoding="async" />
                   <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
@@ -644,19 +451,19 @@
                   </div>
 
                   <div class="project-tabs" role="tablist" aria-label="Bazaar details">
-                    <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-                    <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
-                    <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
+                    <button type="button" id="bz-t1" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true" aria-controls="bz-p1">Overview</button>
+                    <button type="button" id="bz-t2" class="project-tab-button" data-tab="role" role="tab" aria-selected="false" aria-controls="bz-p2" tabindex="-1">My Role</button>
+                    <button type="button" id="bz-t3" class="project-tab-button" data-tab="value" role="tab" aria-selected="false" aria-controls="bz-p3" tabindex="-1">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
+                    <p id="bz-p1" class="project-tab-panel active" data-pane="overview" role="tabpanel" aria-labelledby="bz-t1">
                       A structured e-commerce storefront across fashion, electronics, and home living, removing catalog clutter so shoppers browse effortlessly.
                     </p>
-                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
+                    <p id="bz-p2" class="project-tab-panel" data-pane="role" role="tabpanel" aria-labelledby="bz-t2" hidden>
                       Designed and coded the storefront frontend, organized multi-category product grids, and ensured consistent responsive behavior.
                     </p>
-                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
+                    <p id="bz-p3" class="project-tab-panel" data-pane="value" role="tabpanel" aria-labelledby="bz-t3" hidden>
                       Gives retail brands a clear, modern storefront that highlights products neatly and makes online discovery fast and user-friendly.
                     </p>
                   </div>
@@ -668,20 +475,10 @@
                   </div>
 
                   <div class="project-links">
-                    <a
-                      href="https://fareedulhaqyousafzai.github.io/Bazaar/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-live"
-                    >
+                    <a href="https://fareedulhaqyousafzai.github.io/Bazaar/" target="_blank" rel="noopener noreferrer" class="project-button-live">
                       <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
                     </a>
-                    <a
-                      href="https://github.com/fareedulhaqyousafzai/Bazaar"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-code"
-                    >
+                    <a href="https://github.com/fareedulhaqyousafzai/Bazaar" target="_blank" rel="noopener noreferrer" class="project-button-code">
                       <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
                     </a>
                   </div>
@@ -689,39 +486,21 @@
               </article>
 
               <!-- Project 03: Zaiqa Pasand -->
-              <article
-                class="project-card"
-                data-aos="fade-left"
-                data-aos-delay="300"
-                data-aos-anchor="#projects-track"
-              >
+              <article class="project-card" data-aos="fade-left" data-aos-delay="300" data-aos-anchor="#projects-track">
                 <div class="browser-bar">
                   <div class="browser-dots" aria-hidden="true">
                     <span class="browser-dot browser-dot-red"></span>
                     <span class="browser-dot browser-dot-yellow"></span>
                     <span class="browser-dot browser-dot-green"></span>
                   </div>
-                  <a
-                    href="https://fareedulhaqyousafzai.github.io/ZaiqaPasand/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="browser-address"
-                    title="Open Live Website"
-                  >
+                  <a href="https://fareedulhaqyousafzai.github.io/ZaiqaPasand/" target="_blank" rel="noopener noreferrer" class="browser-address" title="Open Live Website">
                     <i class="fa-solid fa-globe" aria-hidden="true"></i>
                     <span>fareedulhaqyousafzai.github.io/ZaiqaPasand</span>
                   </a>
                 </div>
 
                 <div class="project-preview">
-                  <img
-                    src="assets/images/ZaiqaPasand.webp"
-                    alt="Zaiqa Pasand Restaurant Website Preview"
-                    width="600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <img src="assets/images/ZaiqaPasand.webp" alt="Zaiqa Pasand Restaurant Website Preview" width="600" height="900" loading="lazy" decoding="async" />
                   <div class="preview-fade" aria-hidden="true"></div>
                 </div>
 
@@ -732,19 +511,19 @@
                   </div>
 
                   <div class="project-tabs" role="tablist" aria-label="Zaiqa Pasand details">
-                    <button type="button" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-                    <button type="button" class="project-tab-button" data-tab="role" role="tab" aria-selected="false">My Role</button>
-                    <button type="button" class="project-tab-button" data-tab="value" role="tab" aria-selected="false">Client Value</button>
+                    <button type="button" id="zp-t1" class="project-tab-button active" data-tab="overview" role="tab" aria-selected="true" aria-controls="zp-p1">Overview</button>
+                    <button type="button" id="zp-t2" class="project-tab-button" data-tab="role" role="tab" aria-selected="false" aria-controls="zp-p2" tabindex="-1">My Role</button>
+                    <button type="button" id="zp-t3" class="project-tab-button" data-tab="value" role="tab" aria-selected="false" aria-controls="zp-p3" tabindex="-1">Client Value</button>
                   </div>
 
                   <div class="project-tab-panels">
-                    <p class="project-tab-panel active" data-pane="overview" role="tabpanel">
+                    <p id="zp-p1" class="project-tab-panel active" data-pane="overview" role="tabpanel" aria-labelledby="zp-t1">
                       A modern restaurant website with an organized digital menu and brand story, helping diners discover signature dishes and categories fast.
                     </p>
-                    <p class="project-tab-panel" data-pane="role" role="tabpanel">
+                    <p id="zp-p2" class="project-tab-panel" data-pane="role" role="tabpanel" aria-labelledby="zp-t2" hidden>
                       Built the responsive landing layout, structured menu sections, and styled the full restaurant UI using Bootstrap and custom CSS.
                     </p>
-                    <p class="project-tab-panel" data-pane="value" role="tabpanel">
+                    <p id="zp-p3" class="project-tab-panel" data-pane="value" role="tabpanel" aria-labelledby="zp-t3" hidden>
                       Helps restaurants showcase food offerings professionally, simplify menu browsing on mobile, and build a strong online identity.
                     </p>
                   </div>
@@ -757,20 +536,10 @@
                   </div>
 
                   <div class="project-links">
-                    <a
-                      href="https://fareedulhaqyousafzai.github.io/ZaiqaPasand/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-live"
-                    >
+                    <a href="https://fareedulhaqyousafzai.github.io/ZaiqaPasand/" target="_blank" rel="noopener noreferrer" class="project-button-live">
                       <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
                     </a>
-                    <a
-                      href="https://github.com/fareedulhaqyousafzai/ZaiqaPasand"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-button-code"
-                    >
+                    <a href="https://github.com/fareedulhaqyousafzai/ZaiqaPasand" target="_blank" rel="noopener noreferrer" class="project-button-code">
                       <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
                     </a>
                   </div>
@@ -779,29 +548,16 @@
             </div>
           </div>
 
-          <!-- Carousel Controls (Tablet / Mobile / Landscape) -->
           <div class="carousel-controls">
-            <button
-              type="button"
-              class="carousel-button"
-              id="carousel-previous"
-              aria-label="Previous Project"
-            >
+            <button type="button" class="carousel-button" id="carousel-previous" aria-label="Previous Project">
               <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
             </button>
-
             <div class="carousel-dots" aria-label="Project Slides">
-              <button type="button" class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+              <button type="button" class="carousel-dot active" data-index="0" aria-label="Slide 1" aria-current="true"></button>
               <button type="button" class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
               <button type="button" class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
             </div>
-
-            <button
-              type="button"
-              class="carousel-button"
-              id="carousel-next"
-              aria-label="Next Project"
-            >
+            <button type="button" class="carousel-button" id="carousel-next" aria-label="Next Project">
               <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
             </button>
           </div>
@@ -810,63 +566,35 @@
         </div>
       </section>
 
-      <!-- =======================================================
-           CONTACT SECTION
-      ======================================================= -->
+      <!-- CONTACT SECTION -->
       <section class="contact-section" id="contact-section">
         <h2 class="section-title" data-aos="fade-down" data-aos-offset="90">Let's Connect</h2>
 
         <div class="contact-grid">
           <div data-aos="fade-up-right" data-aos-delay="50" data-aos-offset="90" data-aos-anchor=".contact-grid">
-            <a
-              href="https://wa.me/923306415111"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-card contact-card-whatsapp"
-              aria-label="Chat on WhatsApp"
-            >
+            <a href="https://wa.me/923306415111" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-whatsapp" aria-label="Chat on WhatsApp">
               <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
               <span>WhatsApp</span>
             </a>
           </div>
-
           <div data-aos="fade-up" data-aos-delay="130" data-aos-offset="90" data-aos-anchor=".contact-grid">
-            <a
-              href="mailto:fareedulhaqyousafzai@gmail.com"
-              class="contact-card contact-card-email"
-              aria-label="Send an Email"
-            >
+            <a href="mailto:fareedulhaqyousafzai@gmail.com" class="contact-card contact-card-email" aria-label="Send an Email">
               <i class="fa-regular fa-envelope" aria-hidden="true"></i>
               <span>Email Me</span>
             </a>
           </div>
-
           <div data-aos="zoom-in" data-aos-delay="210" data-aos-offset="90" data-aos-anchor=".contact-grid">
-            <a
-              href="https://github.com/fareedulhaqyousafzai"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-card contact-card-github"
-              aria-label="GitHub Profile"
-            >
+            <a href="https://github.com/fareedulhaqyousafzai" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-github" aria-label="GitHub Profile">
               <i class="fa-brands fa-github" aria-hidden="true"></i>
               <span>GitHub</span>
             </a>
           </div>
-
           <div data-aos="fade-up" data-aos-delay="290" data-aos-offset="90" data-aos-anchor=".contact-grid">
-            <a
-              href="https://www.linkedin.com/in/fareedulhaqyousafzai/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-card contact-card-linkedin"
-              aria-label="LinkedIn Profile"
-            >
+            <a href="https://www.linkedin.com/in/fareedulhaqyousafzai/" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-linkedin" aria-label="LinkedIn Profile">
               <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
               <span>LinkedIn</span>
             </a>
           </div>
-
           <div data-aos="fade-up-left" data-aos-delay="370" data-aos-offset="90" data-aos-anchor=".contact-grid">
             <div class="contact-card contact-card-location">
               <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
@@ -877,63 +605,32 @@
       </section>
     </main>
 
-    <!-- =======================================================
-         FOOTER
-    ======================================================= -->
+    <!-- FOOTER -->
     <footer class="footer">
-      <a
-        href="#hero-section"
-        class="scroll-top-button"
-        title="Go to top"
-        data-aos="zoom-in"
-        data-aos-delay="50"
-        data-aos-offset="20"
-        aria-label="Scroll to top"
-      >
+      <a href="#hero-section" class="scroll-top-button" title="Go to top" data-aos="zoom-in" data-aos-delay="50" data-aos-offset="20" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
       </a>
-
-      <div
-        class="footer-content"
-        data-aos="fade-up"
-        data-aos-delay="120"
-        data-aos-offset="20"
-      >
+      <div class="footer-content" data-aos="fade-up" data-aos-delay="120" data-aos-offset="20">
         <p class="footer-copyright">
-          &copy; <span id="current-year"></span>
+          &copy; <span id="current-year">2026</span>
           <a href="#hero-section" class="footer-brand">Fareed<span class="brand-dot">.</span></a>
           All Rights Reserved.
         </p>
         <p class="footer-tagline">
-          Crafted with
-          <i class="fa-solid fa-heart heart-icon" aria-hidden="true"></i> &amp;
-          <i class="fa-solid fa-mug-hot coffee-icon" aria-hidden="true"></i>
+          Crafted with <i class="fa-solid fa-heart heart-icon" aria-hidden="true"></i> &amp; <i class="fa-solid fa-mug-hot coffee-icon" aria-hidden="true"></i>
         </p>
       </div>
     </footer>
 
-    <!-- =======================================================
-         CUSTOM OVERLAY SCROLLBAR (DESKTOP)
-    ======================================================= -->
+    <!-- CUSTOM OVERLAY SCROLLBAR (DESKTOP) -->
     <div class="custom-scrollbar" id="custom-scrollbar" aria-hidden="true">
-      <button type="button" class="custom-scrollbar-arrow custom-scrollbar-arrow-up" id="custom-scrollbar-up" tabindex="-1">
-        <i class="fa-solid fa-caret-up"></i>
-      </button>
-      <div class="custom-scrollbar-track" id="custom-scrollbar-track">
-        <div class="custom-scrollbar-thumb" id="custom-scrollbar-thumb"></div>
-      </div>
-      <button type="button" class="custom-scrollbar-arrow custom-scrollbar-arrow-down" id="custom-scrollbar-down" tabindex="-1">
-        <i class="fa-solid fa-caret-down"></i>
-      </button>
+      <button type="button" class="custom-scrollbar-arrow custom-scrollbar-arrow-up" id="custom-scrollbar-up" tabindex="-1"><i class="fa-solid fa-caret-up"></i></button>
+      <div class="custom-scrollbar-track" id="custom-scrollbar-track"><div class="custom-scrollbar-thumb" id="custom-scrollbar-thumb"></div></div>
+      <button type="button" class="custom-scrollbar-arrow custom-scrollbar-arrow-down" id="custom-scrollbar-down" tabindex="-1"><i class="fa-solid fa-caret-down"></i></button>
     </div>
 
-    <!-- Scripts (Same Preconnected Cloudflare CDN) -->
-    <script
-      defer
-      src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    ></script>
+    <!-- Deferred Scripts -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script defer src="myscripts.min.js"></script>
   </body>
 </html>
